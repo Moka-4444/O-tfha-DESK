@@ -1,0 +1,18 @@
+{
+  "name": "The Beginner Marketplace",
+  "short_name": "Beginner",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "description": "Discover suppliers, browse products, and manage orders in one modern dashboard.",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+
